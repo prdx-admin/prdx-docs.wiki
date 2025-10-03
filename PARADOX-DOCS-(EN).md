@@ -1,5 +1,7 @@
 # PARADOX (PRDX) — Full Protocol Documentation
 
+[PRDX APP](https://t.me/prdxcoinbot)
+
 ## 1. Introduction to the Philosophy of PARADOX
 
 ### 1.1. The Essence of PARADOX: A Financial Instrument with Predictable Mathematics
